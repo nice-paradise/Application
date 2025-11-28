@@ -12,7 +12,9 @@ target/
 *.iws
 *.iml
 *.ipr
+# JetBrains IDE
 .idea/
+
 
 ### Eclipse ###
 .apt_generated
