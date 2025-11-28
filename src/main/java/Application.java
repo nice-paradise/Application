@@ -1,4 +1,3 @@
-public class Application {
 
     public static void main(String[] args) {
         one();
@@ -32,4 +31,4 @@ public class Application {
         int f = 2;
         System.out.printf("one: a=%d, b=%d%n", e, f);
     }
-}
+
