@@ -1,10 +1,11 @@
+public class Application {
 
     public static void main(String[] args) {
         one();
         System.out.println("Hello");
     }
 
-    static void  one() {
+    public static void  one() {
         int a = 14;
         int b = 15;
         System.out.printf("one: a=%d, b=%d%n", a, b);
@@ -31,4 +32,4 @@
         int f = 2;
         System.out.printf("one: a=%d, b=%d%n", e, f);
     }
-
+}
