@@ -2,6 +2,7 @@ public class Application {
 
     public static void main(String[] args) {
         one();
+        System.out.println("Hello");
     }
 
     public static void  one() {
