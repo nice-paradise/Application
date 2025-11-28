@@ -4,7 +4,7 @@
         System.out.println("Hello");
     }
 
-    public static void  one() {
+    static void  one() {
         int a = 14;
         int b = 15;
         System.out.printf("one: a=%d, b=%d%n", a, b);
